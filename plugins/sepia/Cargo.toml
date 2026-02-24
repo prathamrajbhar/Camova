@@ -1,0 +1,13 @@
+[package]
+name = "sepia"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+image = { version = "0.25" }
+
+# Point at the workspace root library
+camova_lib = { path = "../.." }

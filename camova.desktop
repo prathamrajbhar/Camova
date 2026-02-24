@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Camova
+Comment=Production-grade Linux desktop camera application
+Exec=camova
+Icon=camova
+Terminal=false
+Type=Application
+Categories=Video;AudioVideo;Recorder;
+Keywords=Camera;Recorder;Video;Snapshot;
+StartupNotify=true
